@@ -20,9 +20,9 @@
         },
         "type": "{{ devicetype }}",
         "name": "{{ name }}",
-        "modelid": "LCT015",
+        "modelid": "{{ modelid }}",
         "manufacturername": "Philips",
-        "productname": "Hue color lamp",
+        "productname": "{{ productname }}",
         "capabilities": {
             "certified": true,
             "control": {
@@ -38,7 +38,7 @@
             }
         },
         "config": {
-            "archetype": "sultanbulb",
+            "archetype": "{{ archetype }}",
             "function": "mixed",
             "direction": "omnidirectional"
         },

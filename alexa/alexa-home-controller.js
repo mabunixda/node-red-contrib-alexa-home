@@ -753,7 +753,24 @@ module.exports = function (RED) {
     return deviceList;
   };
 
+  // Hue v1 product data: only the plug differs, all lights keep the original values
+  const DEVICE_PROFILES = {
+    "On/Off plug-in unit": {
+      modelid: "LOM001",
+      statemodelid: "LOM001",
+      productname: "Hue smart plug",
+      archetype: "plug",
+    },
+  };
+  const DEFAULT_PROFILE = {
+    modelid: "LCT015",
+    statemodelid: "LTW011",
+    productname: "Hue color lamp",
+    archetype: "sultanbulb",
+  };
+
   AlexaHomeController.prototype.generateAPIDevice = function (uuid, node) {
+    const profile = DEVICE_PROFILES[node.devicetype] || DEFAULT_PROFILE;
     const defaultAttributes = {
       on:
         typeof node.state === "object" && node.state !== null
@@ -768,6 +785,10 @@ module.exports = function (RED) {
       ct: 199,
       colormode: "ct",
       uniqueid: node.uniqueid,
+      modelid: profile.modelid,
+      statemodelid: profile.statemodelid,
+      productname: profile.productname,
+      archetype: profile.archetype,
     };
 
     return defaultAttributes;

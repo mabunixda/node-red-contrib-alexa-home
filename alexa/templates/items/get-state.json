@@ -21,6 +21,6 @@
     },
     "type": "{{ devicetype }}",
     "name": "{{ name }}",
-    "modelid": "LTW011",
+    "modelid": "{{ statemodelid }}",
     "swversion": "1.29.0_r21169"
 }
