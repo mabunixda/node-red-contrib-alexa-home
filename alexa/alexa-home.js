@@ -15,6 +15,7 @@ module.exports = function (RED) {
     SWITCH: "On/Off plug-in unit",
     DIMMER: "Dimmable light",
     COLOR: "Color light",
+    COLOR_TEMPERATURE: "Color temperature light",
   };
 
   // Default color coordinates (warm white)

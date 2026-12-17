@@ -485,6 +485,7 @@ class HueApiV2Handler {
       "Color light": "hue_bulb",
       "Extended color light": "hue_bulb",
       "Color temperature light": "white_and_color_ambiance_bulb",
+      "On/Off plug-in unit": "plug",
     };
     return mapping[deviceType] || "sultan_bulb";
   }
@@ -498,6 +499,7 @@ class HueApiV2Handler {
       "Color light": "LCT015",
       "Extended color light": "LCT015",
       "Color temperature light": "LTW011",
+      "On/Off plug-in unit": "LOM001",
     };
     return mapping[deviceType] || "LTW011";
   }
@@ -511,6 +513,7 @@ class HueApiV2Handler {
       "Color light": "Hue color lamp",
       "Extended color light": "Hue color lamp",
       "Color temperature light": "Hue white ambiance lamp",
+      "On/Off plug-in unit": "Hue smart plug",
     };
     return mapping[deviceType] || "Hue white lamp";
   }
